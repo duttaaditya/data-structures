@@ -1,12 +1,5 @@
-import math
-import os
-import random
-import re
-import sys
-
 
 def reverseArray(a):
-    # Write your code here
     l = len(a)
     b = []
     

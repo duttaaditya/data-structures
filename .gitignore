@@ -2,3 +2,6 @@ target/*
 target
 debug/
 **/*.rs.bk
+*.pdb
+*.profraw
+*.dSYM/
